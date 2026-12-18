@@ -1,0 +1,11 @@
+[package]
+name = "desktop"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+chip8_core = { path = "../chip8_core" }
+sdl2 = "^0.34.3"
+
+[target.x86_64-pc-windows-gnu]
+rustflags = ["-L", "native=C:/Users/rande/Downloads/SDL2-2.32.10/x86_64-w64-mingw32/lib"]
